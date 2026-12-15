@@ -1,0 +1,6 @@
+{
+  "name": "AI Life Navigator",
+  "description": "專為大學生設計的自我探索與生涯路徑導航平台，協助發掘潛在優勢並將目標轉化為具體行動。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
